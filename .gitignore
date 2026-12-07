@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+heart-disease.zip
+processed.cleveland.data
